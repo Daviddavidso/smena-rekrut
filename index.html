@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Работа просто — вакансии курьеров, складов, магазинов, банков и удалённо</title>
+<meta name="description" content="Вакансии крупных компаний и их партнёров: доставка, склады, магазины, банки, удалённый формат. Для соискателей бесплатно.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Работа просто — рекрутинговое агентство">
+<meta property="og:description" content="Работа рядом с домом и удалённо: доставка, склады, магазины, банки. Для соискателей бесплатно.">
+<meta property="og:image" content="https://daviddavidso.github.io/smena-rekrut/img/og.jpg?v=20261208054533">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/Geologica.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261208054533">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="logo" href="#top"><img class="logo__img" src="img/logo.svg" alt="Работа просто — рекрутинговое агентство" width="186" height="38"><span class="vh">, в начало страницы</span></a>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="#jobs">Вакансии</a></li>
+        <li><a href="#how">Как устроено</a></li>
+        <li><a href="#faq">Вопросы</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--sm hdr__cta" href="#lead">Оставить заявку</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="top" aria-labelledby="hero-h">
+    <div class="hero__grid">
+      <div>
+        <p class="pill"><i aria-hidden="true"></i><span data-s="heroPill">Рекрутинговое агентство</span></p>
+        <h1 id="hero-h"><span data-s="heroTitle">Найдём работу рядом с&nbsp;домом.</span> <em data-s="heroAccent">Просто и&nbsp;бесплатно</em></h1>
+        <p class="hero__lead" data-s="heroLead">Доставка, склады, магазины, банки и удалёнка. Собрали вакансии крупных компаний и их партнёров — выберите подходящую и откликнитесь на сайте компании. С соискателей мы денег не берём.</p>
+        <div class="hero__cta"><a class="btn" href="#jobs">Смотреть вакансии</a><a class="btn btn--soft" href="#lead">Оставить заявку</a></div>
+        <ul class="trust" role="list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg><b data-s="trust1Title">Бесплатно</b><span data-s="trust1Text">Не берём денег с соискателей — ни за подбор, ни за оформление.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5h6v2M3 12h18"/></svg><b data-s="trust2Title">Крупные компании</b><span data-s="trust2Text">Вакансии сервисов и их партнёров. Отклик — пара минут.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><b data-s="trust3Title">На связи</b><span data-s="trust3Text">Не нашли подходящую — оставьте заявку, подберём сами.</span></li>
+        </ul>
+      </div>
+      <div class="open">
+        <div class="open__head"><h2 id="open-h" data-s="openTitle">Сейчас открыто</h2><span class="open__num" id="open-num" aria-hidden="true">—</span></div>
+        <p class="vh" id="open-count"></p>
+        <ul class="open__list" id="open-list" role="list"></ul>
+        <a class="btn" href="#jobs">Все вакансии</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="jobs" aria-labelledby="jobs-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="label" data-s="jobsKicker">Вакансии компаний</p><h2 id="jobs-h" data-s="jobsTitle">Выберите, где удобно работать</h2></div>
+        <p class="sec__lead" data-s="jobsLead">Отметьте раздел и кому подходит — список сузится сразу. «Откликнуться» ведёт на анкету компании, а у вакансий агентства — к заявке здесь, на сайте. Не нашли подходящую? Оставьте заявку — подберём.</p>
+      </div>
+      <ul class="brands" id="brands" role="list" aria-label="Компании, чьи вакансии на сайте" hidden></ul>
+      <div class="jobs__bar">
+        <div class="filters" role="group" aria-label="Раздел вакансий" id="filters" hidden></div>
+        <div class="tags" role="group" aria-labelledby="tags-l" id="tags-box" hidden><span class="tags__l" id="tags-l">Кому подойдёт</span><div class="tags__list" id="tags"></div></div>
+        <div class="jobs__meta-row"><p class="jobs__meta" id="jobs-meta"></p><button class="jobs__reset" type="button" id="jobs-reset" hidden>Сбросить фильтры</button></div>
+      </div>
+      <p class="vh" role="status" id="jobs-status"></p>
+      <ul class="jobs" id="jobs-list" role="list"><li class="state">Загружаем вакансии…</li></ul>
+      <div class="jobs__empty" id="jobs-empty" hidden><p>Под такое сочетание вакансий пока нет. Снимите один из фильтров или оставьте заявку — подберём вручную.</p><button class="btn btn--soft" type="button" id="jobs-empty-reset">Сбросить фильтры</button></div>
+      <noscript><p class="state">Чтобы увидеть вакансии, включите JavaScript в браузере — или оставьте заявку ниже, подберём сами.</p></noscript>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="how" aria-labelledby="how-h">
+    <div class="sec__head">
+      <div><p class="label">Как устроено</p><h2 id="how-h" data-s="howTitle">От отклика до первой смены</h2></div>
+      <p class="sec__lead" data-s="howLead">Мы помогаем найти вакансию и разобраться в условиях. Собеседование и оформление — у компании.</p>
+    </div>
+    <ol class="steps" role="list">
+      <li><b data-s="step1Title">Выбираете вакансию</b><span data-s="step1Text">Смотрите город, график и условия в карточке.</span></li>
+      <li><b data-s="step2Title">Откликаетесь</b><span data-s="step2Text">Кнопка в карточке ведёт на анкету компании — пара минут. Оставьте нам контакт — закрепим вакансию за вами.</span></li>
+      <li><b data-s="step3Title">С вами связываются</b><span data-s="step3Text">Компания перезванивает и приглашает на встречу или обучение.</span></li>
+      <li><b data-s="step4Title">Выход на смену</b><span data-s="step4Text">Оформление — у компании, условия — как в вакансии.</span></li>
+    </ol>
+  </section>
+
+  <section class="sec wrap" id="reviews" aria-labelledby="reviews-h" hidden>
+    <div class="sec__head">
+      <div><p class="label" data-s="reviewsKicker">Отзывы</p><h2 id="reviews-h" data-s="reviewsTitle">Кто уже вышел на смену</h2></div>
+      <p class="sec__lead" data-s="reviewsLead">Истории людей, которые нашли вакансию через нас.</p>
+    </div>
+    <ul class="revs" id="revs" role="list" aria-labelledby="reviews-h"></ul>
+  </section>
+
+  <section class="sec wrap" id="lead" aria-labelledby="lead-h">
+    <div class="lead">
+      <div>
+        <h2 id="lead-h" data-s="leadTitle">Не нашли подходящую?</h2>
+        <p data-s="leadText">Оставьте контакт и город — подберём вакансию под ваш график и свяжемся с вами. Это бесплатно.</p>
+        <p id="tg-line" hidden>Удобнее в мессенджере? <a id="tg-inline" href="#lead">Напишите нам в Telegram<span class="vh"> (откроется в новой вкладке)</span></a>.</p>
+      </div>
+      <form class="form" id="lead-form" novalidate>
+        <div class="field"><label for="f-name">Как вас зовут</label><input id="f-name" name="name" autocomplete="given-name" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+        <div class="field"><label for="f-contact">Телефон или ник в Telegram</label><input id="f-contact" name="contact" autocomplete="tel" inputmode="text" required aria-describedby="h-contact e-contact"><span class="hint" id="h-contact">Например +7 900 000-00-00 или @nickname</span><span class="err" id="e-contact"></span></div>
+        <div class="field"><label for="f-city">Город и район</label><input id="f-city" name="city" autocomplete="address-level2" required aria-describedby="e-city"><span class="err" id="e-city"></span></div>
+        <div class="field"><label for="f-kind">Какая работа интересует</label><select id="f-kind" name="kind"><option>Любая</option><option>Курьеры</option><option>Склады и сборка</option><option>Магазины</option><option>Банки и финансы</option><option>Удалённо и онлайн</option><option>Мастера</option></select></div>
+        <div class="field full"><label for="f-comment">Комментарий <span class="hint">(необязательно)</span></label><textarea id="f-comment" name="comment" maxlength="500"></textarea></div>
+        <div class="hp" aria-hidden="true" inert><label for="f-site">Не заполняйте это поле</label><input id="f-site" name="site" tabindex="-1" autocomplete="off"></div>
+        <div class="field full"><div class="check"><input type="checkbox" id="f-consent" name="consent" aria-required="true" aria-describedby="e-consent" aria-label="Даю согласие на обработку персональных данных и принимаю политику обработки данных"><label for="f-consent">Даю <a href="soglasie.html" target="_blank" rel="noopener">согласие на обработку персональных данных<span class="vh"> (откроется в новой вкладке)</span></a> и принимаю <a href="privacy.html" target="_blank" rel="noopener">политику обработки данных<span class="vh"> (откроется в новой вкладке)</span></a></label></div><span class="err" id="e-consent"></span></div>
+        <p class="form__note full" id="preview-note" hidden>Это превью сайта: заявки начнут приходить после переноса на ваш домен.</p>
+        <div class="full"><button class="btn" type="submit">Отправить заявку</button></div>
+        <p class="form__status full" role="status" id="form-status"></p>
+        <p class="vh" role="status" id="field-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec wrap faq" id="faq" aria-labelledby="faq-h">
+    <div class="sec__head"><div><p class="label">Вопросы</p><h2 id="faq-h">Частые вопросы</h2></div></div>
+    <details data-faq="1"><summary>Это правда бесплатно?</summary><p>Да. Вознаграждение за подбор нам платит компания. С соискателей не берём денег ни за что: ни за анкету, ни за обучение, ни за «место в очереди».</p></details>
+    <details data-faq="2"><summary>Оформление официальное?</summary><p>Зависит от вакансии: где-то трудовой договор по ТК РФ, где-то самозанятость или договор. Это написано в карточке каждой вакансии.</p></details>
+    <details data-faq="3"><summary>Нужен опыт?</summary><p>Для большинства вакансий — нет: компании обучают сами, а в сортировочном центре Яндекс Маркета стажировка ещё и оплачивается.</p></details>
+    <details data-faq="4"><summary>Можно без гражданства РФ?</summary><p>Многие вакансии открыты для граждан ЕАЭС: Беларуси, Казахстана, Армении и Кыргызстана. Для сортировочного центра нужно законное основание находиться в РФ — виза, РВП, ВНЖ или ТЭКС. Подробности — в карточке вакансии.</p></details>
+    <details data-faq="5"><summary>Сколько ждать ответа после отклика?</summary><p>Обычно компания связывается в течение нескольких дней. Если ответа долго нет — оставьте заявку на этой странице, подскажем.</p></details>
+    <details data-faq="6" hidden><summary></summary><p></p></details>
+    <div class="warn" id="warn" role="note"><h3 data-s="warnTitle">Осторожно, мошенники</h3><p data-s="warnText">Мы никогда не просим предоплату, данные карты или коды из СМС. Если кто-то делает это от нашего имени — прекратите разговор.</p></div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <div class="ftr__brand"><img src="img/logo-mark.svg" alt="" width="30" height="32"><b>Рекрутинговое агентство «<span data-s="brand">Работа просто</span>»</b></div>
+    <div class="ftr__info">
+      <p data-s="footerNote">Сервис оказывает информационно-справочные услуги по подбору предложений о работе и сотрудничестве и не является прямым работодателем. Сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой (ст. 437 ГК РФ).
+Указанный в карточках уровень дохода является ориентировочным и зависит от выбранного графика, объёма выполненных заказов и условий партнёра. Сервис не гарантирует обязательное трудоустройство, заключение договора или получение конкретного дохода — финальные условия и решение о приёме принимаются непосредственно компанией-партнёром.</p>
+      <p class="ftr__req" id="ftr-req">Индивидуальный предприниматель Проворов Игорь Александрович (бренд «Работа-Просто») · ИНН 711871313260 · ОГРНИП 310213005600107</p>
+      <p class="ftr__contact" id="ftr-contact"><a href="mailto:support@rabotaprosto.online">support@rabotaprosto.online</a></p>
+      <ul class="ftr__docs" role="list" aria-label="Документы">
+        <li><a href="privacy.html">Политика обработки персональных данных</a></li>
+        <li><a href="soglasie.html">Согласие на обработку персональных данных</a></li>
+        <li><a href="pravila.html">Правила пользования сайтом</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- Окно перед анкетой партнёра: просим контакт, чтобы отклик не потерялся.
+     Нативный <dialog>: фокус внутри, Esc закрывает, фон недоступен. -->
+<dialog class="gate" id="gate" aria-labelledby="gate-h" aria-describedby="gate-job gate-text">
+  <div class="gate__in">
+    <button class="gate__x" type="button" id="gate-x"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="vh">Закрыть окно</span></button>
+    <div id="gate-ask">
+      <p class="gate__job" id="gate-job"></p>
+      <h2 id="gate-h" data-s="gateTitle">Закрепим вакансию за вами</h2>
+      <p class="gate__text" id="gate-text" data-s="gateText">Оставьте телефон или Telegram. Если компания не перезвонит в течение пары дней, мы свяжемся сами и подскажем, что делать дальше.</p>
+      <form class="gate__form" id="gate-form" novalidate>
+        <div class="field"><label for="g-contact">Телефон или ник в Telegram</label><input id="g-contact" name="contact" autocomplete="tel" inputmode="text" required aria-describedby="h-g-contact e-g-contact"><span class="hint" id="h-g-contact">Например +7 900 000-00-00 или @nickname</span><span class="err" id="e-g-contact"></span></div>
+        <div class="field"><div class="check"><input type="checkbox" id="g-consent" name="consent" aria-required="true" aria-describedby="e-g-consent" aria-label="Даю согласие на обработку персональных данных"><label for="g-consent">Даю <a href="soglasie.html" target="_blank" rel="noopener">согласие на обработку персональных данных<span class="vh"> (откроется в новой вкладке)</span></a></label></div><span class="err" id="e-g-consent"></span></div>
+        <button class="btn gate__go" type="submit"><span data-s="gateBtn">Продолжить к анкете</span><svg class="ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (анкета откроется в новой вкладке)</span></button>
+      </form>
+      <a class="gate__skip" id="gate-skip" href="#" target="_blank" rel="sponsored nofollow noopener"><span data-s="gateSkip">Перейти к анкете без контакта</span><span class="vh"> (откроется в новой вкладке)</span></a>
+    </div>
+    <div class="gate__done" id="gate-done" hidden>
+      <span class="gate__ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      <h2 id="gate-done-h" tabindex="-1" data-s="gateDoneTitle">Готово, вакансия за вами</h2>
+      <p id="gate-done-text" data-s="gateDoneText">Анкета компании открылась в новой вкладке — заполните её до конца. Если компания не перезвонит, мы напишем вам сами.</p>
+      <p class="gate__st" id="gate-done-st"></p>
+      <div class="gate__acts">
+        <a class="btn btn--soft" id="gate-again" href="#" target="_blank" rel="sponsored nofollow noopener">Открыть анкету ещё раз<span class="vh"> (в новой вкладке)</span></a>
+        <button class="btn" type="button" id="gate-close">Вернуться к вакансиям</button>
+      </div>
+    </div>
+    <p class="vh" role="status" id="gate-st"></p>
+  </div>
+</dialog>
+
+<script>if(typeof OFFERS==="undefined"){document.write('<script src="data.js?v=20261208054533"><\/script>');}</script>
+<script src="js/app.js?v=20261208054533"></script>
+</body>
+</html>
